@@ -1,0 +1,356 @@
+*{
+    margin: 0;
+    padding: 0;
+    color: white;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-style: Medium;
+    font-size: 18px;
+}
+.main{
+    height: 100vh;
+    width: 100%;
+    background-color: #4F9CF9;
+}
+
+.nav-bar{
+    height: 60px;
+    width: 100%;
+    display: flex;
+    background-color: #043873;
+}
+
+.logo img{
+    height: 40px;
+    width: 140px;
+    margin: 10px 90px 0 20px;
+}
+
+.icons{
+    width: 100%;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+
+.icon a{
+    align-self: center;
+    text-decoration: none;
+}
+
+.icon{
+    display: flex;
+    margin-right: 20px;
+}
+.icon img{
+    height: 30px;
+    width: 30px;
+}
+
+.button-login button{
+    background-color: #FFE492;
+    padding: 6px;
+    margin-right: 50px;
+    border-radius: 4px;
+}
+
+.button-next button{
+    background-color: #4F9CF9;
+    padding: 9px;
+    margin: 7px 30px 0 0;
+    border-radius: 4px;
+}
+
+.button-next img{
+    height: 10px;
+    width: 10px;
+}
+
+.hero-section{
+    height: 600px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #043873;
+}
+
+.hero-sections{
+    height: 200px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: white;
+}
+
+.hero-section-w{
+    height: 600px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #FFFFFF;
+} 
+
+.box1 p{
+    width: 400px;
+    font-weight: 600;
+    font-style: Bold;
+    font-size: 56px;
+    line-height: 100%;
+}
+
+.box2 p{
+    width: 500px;
+    font-weight: 500;
+    font-style: Regular;
+    font-size: 18px;
+    line-height: 30px;
+    margin: 40px 0 40px 0;
+}
+
+.boxs img{
+    width: 400px;
+    height: 400px;
+}
+
+.box3 p{
+    color: black;
+    width: 400px;
+    font-weight: 600;
+    font-style: Bold;
+    font-size: 56px;
+    line-height: 100%;
+    letter-spacing: -2%;
+}
+
+.box4 p{
+    color: black;
+    width: 500px;
+    font-weight: 500;
+    font-style: Regular;
+    font-size: 18px;
+    line-height: 30px;
+    letter-spacing: -2%;
+    margin: 40px 0 40px 0;
+}
+
+.boxs img{
+    width: 400px;
+    height: 400px;
+}
+
+.box5 p{
+    width: 500px;
+    font-weight: 600;
+    font-style: Bold;
+    font-size: 56px;
+    line-height: 80%;
+}
+
+.box6 p{
+    width: 500px;
+    font-weight: 500;
+    font-style: Regular;
+    font-size: 18px;
+    line-height: 30px;
+    letter-spacing: -2%;
+    margin: 30px 0 30px 0;
+}
+
+.box7 p , .title p , .feedback-header{
+    height: 100px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color:#212529;
+    font-weight: 600;
+    font-style: Bold;
+    font-size: 56px;
+    line-height: 80%;
+    margin-top: 70px;
+}
+
+.feedback-div{
+    display: flex;
+    justify-content: space-evenly;
+    margin-bottom: 5%;
+    box-shadow: 20px black;
+}
+
+.client-divs{
+    background-color: #4090f2;
+    height: 380px;
+    width: 350px;
+    border-radius: 14px;
+}
+
+.client-div{
+    padding: 28px;
+}
+
+.feedback-img{
+    height: 55px;
+    width: 55px;
+    padding: 10px ;
+}
+
+.client-divs h2{
+    color: black;
+    text-align: end;
+    padding: 0px 20px 0px 0px;
+    font-size: larger;
+}
+
+.feedback-bottom , .feedback-text{
+    display: flex;
+    align-items: center;
+    padding-left: 18px;
+}
+
+.box8 p{
+    color: black;
+    font-weight: 500;
+    font-style: Regular;
+    font-size: 18px;
+    line-height: 30px;
+    margin-bottom: 40px;
+}
+
+.prices{
+    height: 700px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.price{
+    border: 1.5px solid #FFE492;
+    border-radius: 6px;
+    height: 560px;
+    width: 320px;
+    padding: 40px 0 0 30px;
+
+}
+.price p{
+    color: black;
+    line-height: 40px;
+}
+
+.price button{
+    color: black;
+    background-color: #FFFFFF;
+    padding: 8px;
+    border-radius: 4px;
+    border: 1.5px solid #FFE492;
+}
+.price img{
+    display: inline;
+    height: 18px;
+    width: 18px;
+}
+
+.price-sub1 .title{
+    font-weight: 700;
+    font-size: larger;
+}
+
+.amount{
+    font-weight: 800;
+    font-size: xx-large;
+}
+
+.caption{
+    font-weight: bolder;
+    font-size: 16px;
+}
+
+.per-price{
+    background-color: #043873;
+    border-radius: 15px;
+    height: 620px;
+    width: 320px;
+    padding: 50px 0 0 30px;
+
+}
+.per-price p{
+    color: white;
+    line-height: 45px;
+}
+
+.per-price .amount{
+    font-weight: 800;
+    font-size: xx-large;
+    color: #FFE492;
+}
+.per-price button{
+    background-color: #4F9CF9;
+    padding: 9px;
+    margin: 0 30px 0 0;
+    border-radius: 4px;
+}
+
+.per-price img{
+    display: inline;
+    height: 35px;
+    width: 35px;
+}
+
+.per-price-sub1 .title{
+    font-weight: 700;
+    font-size: larger;
+}
+
+.rep , .rep-y{
+    display: flex;
+    justify-content:flex-start;
+}
+
+.rep img , .rep-y img{
+    height: 22px;
+    width: 22px;
+    padding-right: 10px;
+    padding-top: 8px;
+}
+
+.rep p , .rep-y p{
+    font-size: medium;
+}
+
+.spon-img{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    margin-bottom: 50px;
+}
+
+.footer{
+    height: 270px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    background-color: #043873;
+    padding: 17px;
+}
+
+.footer1{
+    width: 300px;
+    padding: 30px;
+}
+
+
+.footer1 img {
+    width: 150px;
+    height:70px;
+}
+
+.footer1 a{
+    text-decoration: none;
+    display: block;
+}
+
+.footer2{
+    width: 260px;
+}
